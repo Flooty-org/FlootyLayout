@@ -1,0 +1,16 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.6"
+manifest_format = "2.0"
+project_hash = "e756cc5735d8b766a5f7ce777e24892eb017208b"
+
+[[deps.FlootyLayout]]
+deps = ["TextWrap"]
+path = "."
+uuid = "a102ac74-dd30-45cb-bc4c-465fcdc18c77"
+version = "0.1.0"
+
+[[deps.TextWrap]]
+git-tree-sha1 = "43044b737fa70bc12f6105061d3da38f881a3e3c"
+uuid = "b718987f-49a8-5099-9789-dcd902bef87d"
+version = "1.0.2"

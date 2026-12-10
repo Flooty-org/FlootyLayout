@@ -1,0 +1,15 @@
+[deps]
+FlootyLayout = "a102ac74-dd30-45cb-bc4c-465fcdc18c77"
+GLFW = "f7f18e0c-5ee9-5ccd-a5bf-e8befd85ed98"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+WGPUCanvas = "edfb154a-8991-4155-9628-fd26c9c32bf2"
+WGPUCore = "53d714bf-0d76-4802-84b4-6cb75cca55f5"
+WGPUFontRenderer = "a1542f8b-7a0a-4a58-9552-347b60bcd058"
+WGPUgfx = "02f56413-64a8-464d-a8fa-8dfc28b55f81"
+
+[sources]
+FlootyLayout = {path = ".."}
+WGPUCanvas = {path = "/Users/arhik/.julia/dev/WGPUCanvas"}
+WGPUCore = {path = "/Users/arhik/.julia/dev/WGPUCore"}
+WGPUFontRenderer = {path = "/Users/arhik/.julia/dev/WGPUFontRenderer.jl"}
+WGPUgfx = {path = "/Users/arhik/.julia/dev/WGPUgfx"}

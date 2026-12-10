@@ -1,0 +1,17 @@
+name = "FlootyLayout"
+uuid = "a102ac74-dd30-45cb-bc4c-465fcdc18c77"
+version = "0.1.0"
+authors = ["Arhik <arhik23@gmail.com>"]
+
+[deps]
+TextWrap = "b718987f-49a8-5099-9789-dcd902bef87d"
+
+[compat]
+TextWrap = "1"
+julia = "1.8"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
