@@ -31,10 +31,21 @@ const BROWSER_LAYOUT = SessionLayout(:browser,
                  SessionPanel("workspace", false, true)],
     false, false)
 
+# Editor / compound-child layout: the editor is the focus, the parent's
+# terminal interface folds to a strip, chat and workspace stay available as
+# siblings so the child can report back into the same conversation.
+const EDITOR_LAYOUT = SessionLayout(:editor,
+    SessionPanel[SessionPanel("editor", true, false),
+                 SessionPanel("terminal", true, false),
+                 SessionPanel("chat", true, false),
+                 SessionPanel("workspace", true, false)],
+    true, true)
+
 const LAYOUTS = Dict{Symbol, SessionLayout}(
     :chat => CHAT_LAYOUT,
     :terminal => TERMINAL_LAYOUT,
     :browser => BROWSER_LAYOUT,
+    :editor => EDITOR_LAYOUT,
 )
 
 layoutForSessionKind(kind::Symbol) = get(LAYOUTS, kind, TERMINAL_LAYOUT)
